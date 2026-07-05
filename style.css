@@ -7,7 +7,6 @@ body {
     display: flex;
     justify-content: center;
 }
-
 #console-container {
     width: 100%;
     max-width: 700px;
